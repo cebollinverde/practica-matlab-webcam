@@ -1,0 +1,5 @@
+Metodo,Resolucion_Baja,FPS_Baja_Res,Resolucion_Alta,FPS_Alta_Res,Fluctuacion_Baja_ms,Fluctuacion_Alta_ms,Observaciones
+snapshot (webcam),160x120,30.02,1280x720,29.89,NaN,NaN,"Captura individual por llamada (N=100)"
+getsnapshot simple,160x120,29.89,1280x720,97.91,NaN,NaN,"Baja: Abre y cierra flujo en cada foto (N=100) | Alta: Abre y cierra flujo en cada foto (N=100)"
+getsnapshot con disparo manual,160x120,29.99,1280x720,30.09,NaN,NaN,"Flujo ya iniciado en memoria (N=100)"
+Flujo continuo (getdata),160x120,30.04,1280x720,30.22,4.63,5.39,"Fluctuacion baja=4.63 ms, alta=5.39 ms"

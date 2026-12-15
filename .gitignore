@@ -1,0 +1,9 @@
+# Binario compilado localmente (se compila desde fix_gst_v4l2.c)
+libfix_gst_v4l2.so
+
+# Temporales de MATLAB y sistema
+*.asv
+*~
+matlab_crash_dump.*
+.DS_Store
+Thumbs.db
